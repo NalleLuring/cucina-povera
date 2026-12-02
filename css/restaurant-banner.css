@@ -22,11 +22,11 @@
   text-align: center;
 }
 
-/* Grid i stället för flex-wrap: bryter alltid 4 -> 2x2, aldrig 3+1 */
+/* Tre loggor på en rad även på mobil; storlekar som i bannern på therollingbagels.com */
 .restaurant-banner_logos {
   --logo-scale: 1;
   display: grid;
-  grid-template-columns: repeat(4, auto);
+  grid-template-columns: repeat(3, auto);
   justify-content: center;
   justify-items: center;
   align-items: center;
@@ -54,19 +54,15 @@
 }
 
 .restaurant-banner_logo-saluhall {
-  height: calc(44px * var(--logo-scale));
+  height: calc(40px * var(--logo-scale));
 }
 
 .restaurant-banner_logo-taameya {
-  height: calc(28px * var(--logo-scale));
-}
-
-.restaurant-banner_logo-nonparlo {
-  height: calc(13px * var(--logo-scale));
+  height: calc(33px * var(--logo-scale));
 }
 
 .restaurant-banner_logo-bagels {
-  height: calc(34px * var(--logo-scale));
+  height: calc(40px * var(--logo-scale));
 }
 
 @media screen and (max-width: 991px) {
@@ -91,9 +87,6 @@
   }
 
   .restaurant-banner_logos {
-    --logo-scale: 0.8;
-    grid-template-columns: repeat(2, auto);
-    column-gap: 2rem;
-    row-gap: 1.25rem;
+    column-gap: 1.5rem;
   }
 }
